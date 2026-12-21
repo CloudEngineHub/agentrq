@@ -3,7 +3,7 @@
     text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
 <rect class="bg" width="800" height="260" rx="8"/>
 <text class="t1" x="56" y="24" font-size="15" font-weight="600">Docker pulls per day</text>
-<text class="t2" x="56" y="42" font-size="12">agentrq/agentrq · 355,080 pulls in total by 2026-12-19</text>
+<text class="t2" x="56" y="42" font-size="12">agentrq/agentrq · 357,718 pulls in total by 2026-12-20</text>
 <line class="grid" x1="56" x2="784" y1="185" y2="185"/>
 <text class="t2" x="48" y="189" font-size="11" text-anchor="end">1,000</text>
 <line class="grid" x1="56" x2="784" y1="142" y2="142"/>
@@ -17,8 +17,9 @@
 <path class="bar" d="M174,228V110.912a4,4 0 0 1 4,-4h16a4,4 0 0 1 4,4V228Z"><title>2026-12-17: 2,816 pulls</title></path>
 <path class="bar" d="M226,228V80.511a4,4 0 0 1 4,-4h16a4,4 0 0 1 4,4V228Z"><title>2026-12-18: 3,523 pulls</title></path>
 <path class="bar" d="M278,228V151.031a4,4 0 0 1 4,-4h16a4,4 0 0 1 4,4V228Z"><title>2026-12-19: 1,883 pulls</title></path>
+<path class="bar" d="M330,228V118.566a4,4 0 0 1 4,-4h16a4,4 0 0 1 4,4V228Z"><title>2026-12-20: 2,638 pulls</title></path>
 <line class="base" x1="56" x2="784" y1="228" y2="228"/>
 <text class="t2" x="56" y="246" font-size="11">2026-12-15</text>
-<text class="t2" x="290" y="246" font-size="11" text-anchor="end">2026-12-19</text>
-<text class="t1" x="784" y="42" font-size="12" font-weight="600" text-anchor="end">1,883 on 2026-12-19</text>
+<text class="t2" x="342" y="246" font-size="11" text-anchor="end">2026-12-20</text>
+<text class="t1" x="784" y="42" font-size="12" font-weight="600" text-anchor="end">2,638 on 2026-12-20</text>
 </svg>
